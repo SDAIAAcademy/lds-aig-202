@@ -1,0 +1,98 @@
+{
+  "products": {
+    "intiqa": {
+      "ar": "انتقاء",
+      "what": "فرز السير الذاتية وترتيب المتقدمين للوظائف، ويقترح قائمة مختصرة يراجعها موظف التوظيف",
+      "personal": true,
+      "interacts": false,
+      "synthetic": false,
+      "annex3": "employment",
+      "launchedEU": null,
+      "plannedEU": "2028-02"
+    },
+    "hiwar": {
+      "ar": "حوار",
+      "what": "مساعد محادثة وصوت لخدمة عملاء متاجر التجزئة، بشخصية مسماة «سما» وصوت مولَّد لا يحاكي شخصًا حقيقيًا",
+      "personal": true,
+      "interacts": true,
+      "synthetic": true,
+      "annex3": null,
+      "launchedEU": "2025-06"
+    },
+    "tawaqqu": {
+      "ar": "توقّع",
+      "what": "التنبؤ بالطلب على أصناف المتاجر لكل فرع وأسبوع، من مبيعات مجمعة بلا بيانات أفراد",
+      "personal": false,
+      "interacts": false,
+      "synthetic": false,
+      "annex3": null,
+      "launchedEU": "2024-11"
+    }
+  },
+  "clients": [
+    {
+      "product": "intiqa",
+      "market": "ksa",
+      "client": "شركة رواحل للتجزئة (الرياض)",
+      "role": "صاحب عمل",
+      "nyc": false
+    },
+    {
+      "product": "intiqa",
+      "market": "eu",
+      "client": "Van Dijk Logistiek B.V. (روتردام)",
+      "role": "صاحب عمل (عقد موقّع؛ يبدأ الاستخدام في 2028-02)",
+      "nyc": false
+    },
+    {
+      "product": "intiqa",
+      "market": "us",
+      "client": "Hudson Bridge Staffing (نيويورك)",
+      "role": "وكالة توظيف",
+      "nyc": true
+    },
+    {
+      "product": "hiwar",
+      "market": "ksa",
+      "client": "أسواق نُخبة الساحل (جدة)",
+      "role": "متجر تجزئة",
+      "nyc": false
+    },
+    {
+      "product": "hiwar",
+      "market": "eu",
+      "client": "Kaufhaus Lindner GmbH (كولونيا)",
+      "role": "متجر تجزئة",
+      "nyc": false
+    },
+    {
+      "product": "hiwar",
+      "market": "us",
+      "client": "Corner & Co. Grocers (نيويورك)",
+      "role": "متجر تجزئة",
+      "nyc": true
+    },
+    {
+      "product": "tawaqqu",
+      "market": "ksa",
+      "client": "أسواق نُخبة الساحل (جدة)",
+      "role": "متجر تجزئة",
+      "nyc": false
+    },
+    {
+      "product": "tawaqqu",
+      "market": "eu",
+      "client": "Kaufhaus Lindner GmbH (كولونيا)",
+      "role": "متجر تجزئة",
+      "nyc": false
+    },
+    {
+      "product": "tawaqqu",
+      "market": "us",
+      "client": "لا عميل",
+      "role": "",
+      "nyc": false
+    }
+  ],
+  "today": "2026-11-18"
+}
